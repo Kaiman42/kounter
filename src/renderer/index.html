@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Kounter</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div id="markdown-toolbar" class="toolbar-hidden">
+        <button data-command="bold"><b>B</b></button>
+        <button data-command="italic"><i>I</i></button>
+        <button data-command="strike"><s>S</s></button>
+        <button data-command="quote">></button>
+        <button data-command="list">-</button>
+        <button data-command="code">`</button>
+        <button data-command="codeBlock">```</button>
+        <button data-command="link">🔗</button>
+    </div>
+
+    <div class="container">
+        <div class="main-content">
+            <div id="editor" contenteditable="true" spellcheck="false"></div>
+            <div id="placeholder">Cole ou digite seu texto aqui...</div>
+        </div>
+        <div id="minimap-container">
+            <div id="minimap"></div>
+        </div>
+    </div>
+    <div class="footer-controls">
+        <div class="toggle-switch-group">
+            <div class="control-group">
+                <label class="switch">
+                    <input type="checkbox" id="xray-toggle">
+                    <span class="slider"></span>
+                </label>
+                <label for="xray-toggle" class="switch-label">X-Ray</label>
+            </div>
+            <div class="control-group">
+                <label class="switch">
+                    <input type="checkbox" id="mini-toggle">
+                    <span class="slider"></span>
+                </label>
+                <label for="mini-toggle" class="switch-label">Mini</label>
+            </div>
+            <div class="control-group">
+                <label class="switch">
+                    <input type="checkbox" id="preview-toggle">
+                    <span class="slider"></span>
+                </label>
+                <label for="preview-toggle" class="switch-label">Preview</label>
+            </div>
+        </div>
+        <div class="control-group">
+            <button id="clear-button" class="button">Clear</button>
+        </div>
+    </div>
+    <div id="stats-container"></div>
+    <script src="renderer.js"></script>
+</body>
+</html>
